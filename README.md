@@ -11,3 +11,6 @@ Records remain in browser localStorage, which is not encrypted. Use a private de
 
 ## v0.3.0
 Strength logging with exercise suggestions, sets, reps, load, cumulative volume and heaviest logged load. Routine entries store custom training plans as text. Duration remains separate; strength volume excludes bodyweight unless explicitly entered as load. Existing records remain compatible.
+
+## v0.4.0
+Date-effective personal nutrition and hydration targets, daily totals, seven-day target comparisons, body weight history and dated meal plans. Food suggestions do not supply nutritional estimates. Zero disables a target. No prescribed targets or medical recommendations.

@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {nutritionDay,nutritionWeek,validate} from '../public/model.js';
+const goal={module:'Goals',date:'2026-01-01',calories:2000,protein:100,carbs:0,fat:50,water:2000};
+test('date effective targets and missing data',()=>{const r=[goal,{...goal,date:'2026-01-03',calories:2500}];assert.deepEqual(nutritionDay(r,'2026-01-02').calories,{actual:null,target:2000});assert.equal(nutritionDay(r,'2026-01-03').calories.target,2500);assert.equal(nutritionDay(r,'2026-01-02').carbs.target,null)});
+test('aggregates nutrition and hydration independently',()=>{const r=[goal,{module:'Nutrition',date:'2026-01-02',calories:100,protein:0,carbs:20,fat:0},{module:'Hydration',date:'2026-01-02',ml:500}];assert.equal(nutritionDay(r,'2026-01-02').protein.actual,0);assert.equal(nutritionDay(r,'2026-01-02').water.actual,500);assert.equal(nutritionWeek(r,'2026-01-02').length,7)});
+test('validates goals and weight',()=>{assert.equal(validate('Goals',goal).carbs,0);assert.throws(()=>validate('BodyWeight',{date:'2026-01-01',kg:0}))});
