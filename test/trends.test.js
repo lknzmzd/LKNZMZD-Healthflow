@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {trends} from '../public/model.js';
+test('missing differs from logged zero and dates cross month',()=>{const t=trends([{module:'Sleep',date:'2026-03-01',hours:0}],'2026-03-02');assert.equal(t.length,7);assert.equal(t[0].date,'2026-02-24');assert.equal(t[5].sleep,0);assert.equal(t[6].sleep,null)});
+test('sums same day and excludes future',()=>{const t=trends([{module:'Workout',date:'2026-03-02',minutes:10},{module:'Workout',date:'2026-03-02',minutes:20},{module:'Workout',date:'2026-03-03',minutes:50}],'2026-03-02',30);assert.equal(t.at(-1).workout,30)});
+test('rejects invalid period and date',()=>{assert.throws(()=>trends([],'2026-02-30'));assert.throws(()=>trends([],'2026-03-01',8))});
