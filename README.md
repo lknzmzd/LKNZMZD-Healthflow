@@ -23,3 +23,6 @@ Responsive sidebar, eight workspaces, dark/light theme, quick actions, recent ac
 
 ## v0.7.0 — encrypted vault preview
 AES-256-GCM, random 96-bit IV per write, PBKDF2-SHA256 600,000 iterations and random 128-bit salt. Local password gate, five-minute inactivity lock, authenticated backup restore, legacy migration. No account or password recovery. Plaintext calendar exports remain explicit. Browser storage is not a secure erase mechanism; old copies may persist. Not independently audited. Avoid sensitive medical records until reviewed.
+
+## v0.8.0
+Individual set session builder, rest countdown, encrypted batch save and exercise progression combining historical strength and new set entries. Epley estimated 1RM limited to 2–10 reps (single rep uses actual load). Drafts are intentionally memory-only and discarded on lock. Structured reusable templates remain pending.
