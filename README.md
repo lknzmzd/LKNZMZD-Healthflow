@@ -29,3 +29,6 @@ Individual set session builder, rest countdown, encrypted batch save and exercis
 
 ## v0.9.0
 Encrypted custom food library, gram-based portion and multi-ingredient meal calculations, meal categories, macro energy distribution, weight history and date-filtered ingredient checklist. Recipes are logged as aggregate meals, not reusable recipe templates. No external food database. Shopping quantities and checklist state are not persisted.
+
+## v0.10.0
+Structured medical journal modules, blood pressure, generic vitals with explicit units, lab results, allergies, conditions, vaccinations, symptoms, medication intake and manual inventory snapshots. Filtered timeline and measurement histories use the existing encrypted vault. No clinical interpretation, attachment storage or automated medication inventory reconciliation.

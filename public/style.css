@@ -4,3 +4,5 @@
 .session-fields,#training-progress{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}#rest-display{font-size:24px;font-weight:700;color:var(--accent)}
 
 #shopping-list label{display:flex;align-items:center;gap:10px}#shopping-list input{width:auto}#macro-summary progress{width:100%}#weight-progress div{padding:8px;border-bottom:1px solid var(--line)}
+
+#medical-actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}#medical-measurements{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}#medical-measurements progress{width:100%}
