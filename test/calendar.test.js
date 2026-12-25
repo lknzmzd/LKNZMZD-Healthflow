@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {monthDays,upcoming,appointmentICS} from '../public/model.js';
+test('leap month and Monday alignment',()=>{assert.equal(monthDays('2024-02').filter(Boolean).length,29);assert.equal(monthDays('2024-02').indexOf('2024-02-01'),3);assert.throws(()=>monthDays('2024-13'))});
+test('upcoming excludes past and sorts',()=>{assert.deepEqual(upcoming([{module:'Appointments',date:'2026-01-01'},{module:'FollowUp',date:'2026-01-03'},{module:'Appointments',date:'2026-01-02'}],'2026-01-02').map(r=>r.date),['2026-01-02','2026-01-03'])});
+test('calendar export escapes separators and uses local time',()=>{const s=appointmentICS({module:'Appointments',id:'a',date:'2026-01-02',time:'09:30',title:'Doctor, visit',notes:'Check; results'},new Date('2026-01-01T00:00:00Z'));assert.ok(s.includes('DTSTART:20260102T093000'));assert.ok(s.includes('SUMMARY:Doctor\\, visit'));assert.ok(s.endsWith('END:VCALENDAR\r\n'))});

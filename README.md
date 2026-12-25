@@ -14,3 +14,6 @@ Strength logging with exercise suggestions, sets, reps, load, cumulative volume 
 
 ## v0.4.0
 Date-effective personal nutrition and hydration targets, daily totals, seven-day target comparisons, body weight history and dated meal plans. Food suggestions do not supply nutritional estimates. Zero disables a target. No prescribed targets or medical recommendations.
+
+## v0.5.0
+Monthly appointment calendar, upcoming follow-ups, local doctor/contact records, same-day in-app notices and individual plaintext ICS exports with floating local time. No background reminders, appointment completion status or automated medication alerts yet.
