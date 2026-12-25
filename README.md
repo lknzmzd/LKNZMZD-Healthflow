@@ -20,3 +20,6 @@ Monthly appointment calendar, upcoming follow-ups, local doctor/contact records,
 
 ## v0.6.0 — Pro workspace
 Responsive sidebar, eight workspaces, dark/light theme, quick actions, recent activity, searchable module history and redesigned trend charts. Encryption remains pending; this is not a secure medical vault.
+
+## v0.7.0 — encrypted vault preview
+AES-256-GCM, random 96-bit IV per write, PBKDF2-SHA256 600,000 iterations and random 128-bit salt. Local password gate, five-minute inactivity lock, authenticated backup restore, legacy migration. No account or password recovery. Plaintext calendar exports remain explicit. Browser storage is not a secure erase mechanism; old copies may persist. Not independently audited. Avoid sensitive medical records until reviewed.
