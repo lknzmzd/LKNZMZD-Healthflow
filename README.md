@@ -32,3 +32,6 @@ Encrypted custom food library, gram-based portion and multi-ingredient meal calc
 
 ## v0.10.0
 Structured medical journal modules, blood pressure, generic vitals with explicit units, lab results, allergies, conditions, vaccinations, symptoms, medication intake and manual inventory snapshots. Filtered timeline and measurement histories use the existing encrypted vault. No clinical interpretation, attachment storage or automated medication inventory reconciliation.
+
+## v0.11.0
+Custom 1–366 day analytics, seven metrics, line/bar SVG charts, missing-day-aware summaries, CSV export and browser print/PDF. Weight is averaged per logged day; volume combines old and new sets. Reports are plaintext on explicit export. Medical-specific reports and cross-metric correlations remain pending.
