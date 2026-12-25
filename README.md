@@ -35,3 +35,6 @@ Structured medical journal modules, blood pressure, generic vitals with explicit
 
 ## v0.11.0
 Custom 1–366 day analytics, seven metrics, line/bar SVG charts, missing-day-aware summaries, CSV export and browser print/PDF. Weight is averaged per logged day; volume combines old and new sets. Reports are plaintext on explicit export. Medical-specific reports and cross-metric correlations remain pending.
+
+## v0.12.0
+Installable PWA foundation, versioned static-only offline cache, explicit update activation, network status and foreground appointment reminders. No health data is placed in Cache Storage. Browser installation and offline behavior require device verification. No background push or medication scheduling. Cache-first shell updates require activation; save drafts before updating.
