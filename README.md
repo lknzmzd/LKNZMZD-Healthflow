@@ -26,3 +26,6 @@ AES-256-GCM, random 96-bit IV per write, PBKDF2-SHA256 600,000 iterations and ra
 
 ## v0.8.0
 Individual set session builder, rest countdown, encrypted batch save and exercise progression combining historical strength and new set entries. Epley estimated 1RM limited to 2–10 reps (single rep uses actual load). Drafts are intentionally memory-only and discarded on lock. Structured reusable templates remain pending.
+
+## v0.9.0
+Encrypted custom food library, gram-based portion and multi-ingredient meal calculations, meal categories, macro energy distribution, weight history and date-filtered ingredient checklist. Recipes are logged as aggregate meals, not reusable recipe templates. No external food database. Shopping quantities and checklist state are not persisted.
