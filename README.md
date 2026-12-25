@@ -17,3 +17,6 @@ Date-effective personal nutrition and hydration targets, daily totals, seven-day
 
 ## v0.5.0
 Monthly appointment calendar, upcoming follow-ups, local doctor/contact records, same-day in-app notices and individual plaintext ICS exports with floating local time. No background reminders, appointment completion status or automated medication alerts yet.
+
+## v0.6.0 — Pro workspace
+Responsive sidebar, eight workspaces, dark/light theme, quick actions, recent activity, searchable module history and redesigned trend charts. Encryption remains pending; this is not a secure medical vault.
