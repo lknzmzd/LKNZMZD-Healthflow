@@ -12,3 +12,5 @@
 [hidden]{display:none!important}#network-status{font-size:12px}#daily-reminders{padding:12px;border:1px solid var(--line);border-radius:12px;margin-bottom:16px}@media(max-width:600px){.top{flex-wrap:wrap}.top button{min-height:44px}#workspace-nav button{min-height:44px}input,select{font-size:16px}}
 
 #integration-scopes label,.integration-consent{display:flex;gap:10px;align-items:flex-start;margin:8px 0}#integration-scopes input,.integration-consent input{width:auto;flex:none}.integration-preview{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto;font-size:12px;padding:12px;border:1px solid var(--line);border-radius:8px}
+
+.transfer-fingerprint{font-family:monospace;font-size:12px;overflow-wrap:anywhere}#transfer-status{min-height:1.5em}
