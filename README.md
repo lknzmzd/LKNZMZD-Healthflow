@@ -38,3 +38,6 @@ Custom 1–366 day analytics, seven metrics, line/bar SVG charts, missing-day-aw
 
 ## v0.12.0
 Installable PWA foundation, versioned static-only offline cache, explicit update activation, network status and foreground appointment reminders. No health data is placed in Cache Storage. Browser installation and offline behavior require device verification. No background push or medication scheduling. Cache-first shell updates require activation; save drafts before updating.
+
+## v0.13.0 — Permission-controlled integration exports
+Settings includes an explicit one-way gateway for JARVIS, Life OS, Planflow and Control Center. Users select allowed scopes, preview exactly what will be shared, acknowledge the risk of plaintext output, and manually download a JSON payload. The contract excludes record IDs, raw medical data, encryption keys and vault passwords. Appointment titles and times remain sensitive; sharing is opt-in. No automatic delivery, synchronization, remote endpoint or receiving-app integration is claimed. Locking clears previews and permissions.
