@@ -1,9 +1,11 @@
 {
   "name": "lknzmzd-healthflow",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "check": "node --check public/app.js && node --check public/sw.js && node --check public/pwa.js && node --check public/vault.js && node --check public/transfer.js && node --check public/integration.js && node --check public/reports.js && node --check public/model.js && node --check public/training.js && node --check public/nutrition.js && node --check public/medical.js",
+    "verify": "npm run check && npm test"
   }
 }
