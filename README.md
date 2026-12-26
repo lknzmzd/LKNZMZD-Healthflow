@@ -47,3 +47,6 @@ Export a versioned encrypted-vault transfer package, verify its SHA-256 checksum
 
 ## v0.15.0 — Reliability hardening
 CI now runs syntax checks for every production JavaScript module and the full Node test suite. Vault writes validate records before encryption and enforce the documented 10 MB size limit. Encrypted transfer exports enforce 11 MB maximum. Vault backup exports detect another-tab changes. The legacy restore flow asks for confirmation before overwriting an existing vault; device transfer checks for concurrent changes again after confirmation. Four new security regression tests cover encrypted round trips, incorrect passwords, malformed vaults and modified transfer payloads. **No live deployment, browser E2E or independent security audit is claimed.**
+
+## v0.16.0 — Browser regression coverage
+Added Playwright Chromium desktop/mobile smoke tests for vault creation, saving and reopening a workout, PWA registration/cache and offline reload. CI now runs unit/syntax and browser jobs; artifacts retained for failures. Existing-vault backup restore now rechecks both vault and legacy storage after confirmation to avoid overwriting a concurrent change. Run locally with `npm install && npx playwright install chromium && npm run test:e2e`. **CI execution and actual browser success must be verified before claiming release quality.**
