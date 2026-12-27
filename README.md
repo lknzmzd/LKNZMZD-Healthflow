@@ -50,3 +50,6 @@ CI now runs syntax checks for every production JavaScript module and the full No
 
 ## v0.16.0 — Browser regression coverage
 Added Playwright Chromium desktop/mobile smoke tests for vault creation, saving and reopening a workout, PWA registration/cache and offline reload. CI now runs unit/syntax and browser jobs; artifacts retained for failures. Existing-vault backup restore now rechecks both vault and legacy storage after confirmation to avoid overwriting a concurrent change. Run locally with `npm install && npx playwright install chromium && npm run test:e2e`. **CI execution and actual browser success must be verified before claiming release quality.**
+
+## v0.17.0 — Integration consent and browser regressions
+The sharing gateway now requires an explicit preview plus consent before downloading plaintext JSON. Any data re-render invalidates the preview/consent to avoid exporting stale health information. Changing scopes also invalidates the preview. Added browser regression tests for permission gating, stale-preview invalidation after editing health data, and rejection of incorrect vault passwords. These are tests added to CI, **not evidence that CI or production deployment passed**.
