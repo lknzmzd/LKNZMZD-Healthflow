@@ -53,3 +53,6 @@ Added Playwright Chromium desktop/mobile smoke tests for vault creation, saving 
 
 ## v0.17.0 — Integration consent and browser regressions
 The sharing gateway now requires an explicit preview plus consent before downloading plaintext JSON. Any data re-render invalidates the preview/consent to avoid exporting stale health information. Changing scopes also invalidates the preview. Added browser regression tests for permission gating, stale-preview invalidation after editing health data, and rejection of incorrect vault passwords. These are tests added to CI, **not evidence that CI or production deployment passed**.
+
+## v0.18.0 — Health reminder correctness and browser regression coverage
+Fixed a follow-up reminder display bug: FollowUp entries do not contain a time field, and their title is now rendered safely. Expanded Playwright coverage for follow-up reminders and verifying that plaintext workout names are absent from localStorage. Corrected the sharing regression test to explicitly select the Workout module before entering workout fields. CI and live deployment remain unverified until runs are observed.
