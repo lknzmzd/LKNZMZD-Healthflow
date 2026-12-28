@@ -56,3 +56,6 @@ The sharing gateway now requires an explicit preview plus consent before downloa
 
 ## v0.18.0 — Health reminder correctness and browser regression coverage
 Fixed a follow-up reminder display bug: FollowUp entries do not contain a time field, and their title is now rendered safely. Expanded Playwright coverage for follow-up reminders and verifying that plaintext workout names are absent from localStorage. Corrected the sharing regression test to explicitly select the Workout module before entering workout fields. CI and live deployment remain unverified until runs are observed.
+
+## v0.19.0 — Transfer and export consistency safeguards
+Encrypted device transfer now rechecks that the vault has not changed after package generation, before initiating the download. Plaintext integration export must exactly match the last reviewed preview both before and after the confirmation dialog, preventing unreviewed content from being exported. Added browser tests for transfer round trip and rejection of incorrect transfer passwords without modifying local storage. The new tests are committed but their execution is not yet verified.
