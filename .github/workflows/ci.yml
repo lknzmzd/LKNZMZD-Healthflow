@@ -14,6 +14,7 @@ jobs:
       - run: npm run verify
   browser:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     container:
       image: mcr.microsoft.com/playwright:v1.58.2-noble
     steps:
@@ -24,9 +25,13 @@ jobs:
       - run: npm install --no-package-lock
       - run: node -e "console.log('Playwright browsers provided by pinned Noble container')"
       - run: npm run test:e2e
+        env:
+          CI: 'true'
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
           name: playwright-results
-          path: test-results/
+          path: |
+            test-results/
+            playwright-report/
           retention-days: 7

@@ -62,3 +62,6 @@ Encrypted device transfer now rechecks that the vault has not changed after pack
 
 ## v0.20.0 — Browser CI infrastructure repair
 GitHub Actions run 52288478692 showed unit verification passing and browser CI failing before tests because the ubuntu-latest runner resolved to Ubuntu 26.04, which Playwright 1.58.2 did not support for browser dependency installation. Browser CI now uses the official pinned Playwright v1.58.2 Ubuntu Noble container with preinstalled Chromium and dependencies, avoiding unsupported host OS dependency installation. The existing browser test suite remains enabled. Verify the new workflow run before asserting that browser tests pass.
+
+## v0.21.0 — Deterministic browser CI diagnostics
+Playwright browser CI now caps worker concurrency at two, limits retries to CI, adds 10-second assertion timeouts, retains failure screenshots/traces and HTML reports, and runs its static HTTP server on all container interfaces while checking the loopback address. The browser job has a 15-minute timeout and uploads both trace results and HTML reports on failure. These changes improve diagnosis of slow or failing E2E cases; they do not prove the browser suite passes.
