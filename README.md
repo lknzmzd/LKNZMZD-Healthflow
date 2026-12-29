@@ -59,3 +59,6 @@ Fixed a follow-up reminder display bug: FollowUp entries do not contain a time f
 
 ## v0.19.0 — Transfer and export consistency safeguards
 Encrypted device transfer now rechecks that the vault has not changed after package generation, before initiating the download. Plaintext integration export must exactly match the last reviewed preview both before and after the confirmation dialog, preventing unreviewed content from being exported. Added browser tests for transfer round trip and rejection of incorrect transfer passwords without modifying local storage. The new tests are committed but their execution is not yet verified.
+
+## v0.20.0 — Browser CI infrastructure repair
+GitHub Actions run 52288478692 showed unit verification passing and browser CI failing before tests because the ubuntu-latest runner resolved to Ubuntu 26.04, which Playwright 1.58.2 did not support for browser dependency installation. Browser CI now uses the official pinned Playwright v1.58.2 Ubuntu Noble container with preinstalled Chromium and dependencies, avoiding unsupported host OS dependency installation. The existing browser test suite remains enabled. Verify the new workflow run before asserting that browser tests pass.
