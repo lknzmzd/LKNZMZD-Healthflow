@@ -65,3 +65,6 @@ GitHub Actions run 52288478692 showed unit verification passing and browser CI f
 
 ## v0.21.0 — Deterministic browser CI diagnostics
 Playwright browser CI now caps worker concurrency at two, limits retries to CI, adds 10-second assertion timeouts, retains failure screenshots/traces and HTML reports, and runs its static HTTP server on all container interfaces while checking the loopback address. The browser job has a 15-minute timeout and uploads both trace results and HTML reports on failure. These changes improve diagnosis of slow or failing E2E cases; they do not prove the browser suite passes.
+
+## v0.22.0 — Fix stale PWA test and isolate mobile boot failures
+CI run 52420988473 reported 10 passing and 8 failing browser tests. The PWA cache assertion incorrectly expected v0.16.0 despite the app using v0.21.0; it now checks the v0.22.0 cache exactly. Mobile failures timed out while locating navigation controls, so a dedicated mobile/desktop boot regression test now verifies all eight workspace buttons, quick-add availability, and uncaught initialization exceptions before and after vault creation. This intentionally keeps mobile coverage enabled and exposes initialization failures rather than hiding them. Test pass status requires the new GitHub Actions run.
