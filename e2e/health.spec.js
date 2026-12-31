@@ -1,7 +1,7 @@
 import {openWorkspace} from './helpers.js';
 import {test,expect} from '@playwright/test';
 test('health workspace renders follow-up reminders without undefined labels',async({page})=>{
-await page.goto('/');await page.locator('#vault-password').fill('Long-test-password-12345');await page.locator('#vault-confirm').fill('Long-test-password-12345');await page.locator('#vault-submit').click();await expect(page.locator('#app-shell')).toBeVisible();
+await page.goto('/');await page.locator('#vault-password').fill('Long-test-password-12345');await page.locator('#vault-confirm').fill('Long-test-password-12345');await page.locator('#vault-submit').click();await expect(page.locator('#app-shell[data-ready="true"]')).toBeVisible();
 await openWorkspace(page,'Calendar');
 await page.locator('#nav button').filter({hasText:'FollowUp'}).click();
 await page.locator('#entry [name="title"]').fill('Call clinic');await page.locator('#entry [name="notes"]').fill('Confirm appointment');await page.locator('#save').click();

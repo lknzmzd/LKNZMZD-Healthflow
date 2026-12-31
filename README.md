@@ -71,3 +71,6 @@ CI run 52420988473 reported 10 passing and 8 failing browser tests. The PWA cach
 
 ## v0.23.0 — Explicit vault UI readiness and mobile navigation diagnostics
 CI run 52639878654 passed 14 browser tests and failed 6 mobile workflows on navigation/quick-add locator timeouts, despite the dedicated mobile boot test passing. The unlocked app now exposes `data-ready=true` only after initial workspace selection and render complete; locking clears this readiness marker. Browser workflow tests now use a shared workspace navigation helper that verifies readiness, button visibility and destination heading, so future failures distinguish startup from navigation. This is a diagnostic hardening change, not a confirmed resolution of mobile test failures.
+
+## v0.24.0 — Ready-state assertions and PWA cache regression repair
+The v0.23.0 CI run passed unit checks but reported eight browser failures. Its PWA cache assertion was still hardcoded to v0.22.0, while the shipped service worker used v0.23.0. The assertion now matches the v0.24.0 release. Mobile initialization checks now wait for the application's explicit data-ready marker, which is set only after workspace setup and rendering complete. This narrows the diagnosis of mobile navigation failures without removing mobile tests. Full CI must still be verified.
