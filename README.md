@@ -74,3 +74,6 @@ CI run 52639878654 passed 14 browser tests and failed 6 mobile workflows on navi
 
 ## v0.24.0 — Ready-state assertions and PWA cache regression repair
 The v0.23.0 CI run passed unit checks but reported eight browser failures. Its PWA cache assertion was still hardcoded to v0.22.0, while the shipped service worker used v0.23.0. The assertion now matches the v0.24.0 release. Mobile initialization checks now wait for the application's explicit data-ready marker, which is set only after workspace setup and rendering complete. This narrows the diagnosis of mobile navigation failures without removing mobile tests. Full CI must still be verified.
+
+## v0.25.0 — Mobile workspace navigation usability
+The latest CI run reported 14 browser tests passing and six mobile interaction timeouts. Mobile workspace navigation now uses a visible responsive grid instead of a horizontally overflowing single-row navigation strip; compact screens use two columns and a full-width quick-add button. Added a mobile interaction regression test that actually clicks Calendar, Settings, Journal and Quick Add, rather than only checking visibility. Existing tests remain enabled; passing CI is not yet established.
