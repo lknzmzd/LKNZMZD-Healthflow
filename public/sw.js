@@ -1,4 +1,4 @@
-const CACHE='healthflow-shell-v0.25.0',ASSETS=['/','/index.html','/style.css','/app.js','/model.js','/vault.js','/training.js','/nutrition.js','/medical.js','/reports.js','/integration.js','/transfer.js','/pwa.js','/manifest.webmanifest','/icon.svg','/maskable.svg'];const allowed=new Set(ASSETS);
+const CACHE='healthflow-shell-v0.26.0',ASSETS=['/','/index.html','/style.css','/app.js','/model.js','/vault.js','/training.js','/nutrition.js','/medical.js','/reports.js','/integration.js','/transfer.js','/pwa.js','/manifest.webmanifest','/icon.svg','/maskable.svg'];const allowed=new Set(ASSETS);
 self.addEventListener('install',e=>e.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(ASSETS.map(p=>new Request(p,{cache:'reload'})))})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('healthflow-shell-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener('message',e=>{if(e.data==='ACTIVATE_UPDATE')self.skipWaiting()});

@@ -77,3 +77,6 @@ The v0.23.0 CI run passed unit checks but reported eight browser failures. Its P
 
 ## v0.25.0 — Mobile workspace navigation usability
 The latest CI run reported 14 browser tests passing and six mobile interaction timeouts. Mobile workspace navigation now uses a visible responsive grid instead of a horizontally overflowing single-row navigation strip; compact screens use two columns and a full-width quick-add button. Added a mobile interaction regression test that actually clicks Calendar, Settings, Journal and Quick Add, rather than only checking visibility. Existing tests remain enabled; passing CI is not yet established.
+
+## v0.26.0 — PWA cache contract regression test
+The v0.25.0 CI run passed 20 browser tests and failed two PWA cache assertions because the test still expected the v0.24.0 cache. Browser tests now read the cache identifier from the served service-worker script and verify that the active worker's named cache exists and contains the offline entrypoint and app script. This avoids fragile hardcoded release numbers while checking real cached assets. The next CI run must confirm the fix.
