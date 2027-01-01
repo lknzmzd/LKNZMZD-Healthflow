@@ -80,3 +80,6 @@ The latest CI run reported 14 browser tests passing and six mobile interaction t
 
 ## v0.26.0 — PWA cache contract regression test
 The v0.25.0 CI run passed 20 browser tests and failed two PWA cache assertions because the test still expected the v0.24.0 cache. Browser tests now read the cache identifier from the served service-worker script and verify that the active worker's named cache exists and contains the offline entrypoint and app script. This avoids fragile hardcoded release numbers while checking real cached assets. The next CI run must confirm the fix.
+
+## v0.27.0
+Adds on-device encrypted vault integrity verification, with record validation and concurrent-change detection; strengthens save session guards and includes browser regression. Previous v0.26.0 CI was green. New CI pending.
